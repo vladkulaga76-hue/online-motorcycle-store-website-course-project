@@ -1,0 +1,19 @@
+$accent: #e34c26;
+$shadow-hover: 0 15px 35px rgba(0, 0, 0, 0.5);
+$transition-smooth: 0.35s cubic-bezier(0.25, 0.8, 0.25, 1.2);
+@mixin card-lift 
+{
+  transition: transform $transition-smooth, box-shadow $transition-smooth;
+  &:hover 
+  {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: $shadow-hover;
+    border-color: $accent;
+  }
+}
+.category-card,
+.advantage-card,
+.review-card 
+{
+  @include card-lift;
+}

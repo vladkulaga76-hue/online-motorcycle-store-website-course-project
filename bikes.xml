@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bikes>
+  <bike id="1" name="SHARMAX GP RS 601 Ultra" price="25739" cc="554" engineGroup="lt600" type="sport" hp="61" image="p1.jpg" fuel="4.2" weight="168" seatHeight="810" abs="yes"/>
+  <bike id="2" name="Yamaha FZ 250 replica" price="7278" cc="250" engineGroup="lt600" type="sport" hp="18" image="p2.jpg" fuel="3.0" weight="145" seatHeight="780" abs="no"/>
+  <bike id="3" name="VOGE RR525" price="19097" cc="494" engineGroup="lt600" type="sport" hp="55" image="p3.jpg" fuel="3.8" weight="178" seatHeight="790" abs="yes"/>
+  <bike id="4" name="ZONTES ZT703-RR" price="27633" cc="699" engineGroup="600-1000" type="sport" hp="102" image="p4.jpg" fuel="5.1" weight="195" seatHeight="820" abs="yes" />
+  <bike id="5" name="Harley-Davidson Breakout 117" price="61212" cc="1898" engineGroup="gt1000" type="cruiser" hp="101" image="p5.webp" fuel="6.8" weight="310" seatHeight="665" abs="yes"/>
+  <bike id="6" name="Crusader 1100" price="54979" cc="1250" engineGroup="gt1000" type="cruiser" hp="105" image="p6.webp" fuel="5.9" weight="295" seatHeight="680" abs="yes"/>
+  <bike id="7" name="BMW R 18" price="64364" cc="1802" engineGroup="gt1000" type="cruiser" hp="91" image="p7.webp" fuel="6.2" weight="345" seatHeight="690" abs="yes"/>
+  <bike id="8" name="Ducati Diavel V4" price="108486" cc="1158" engineGroup="gt1000" type="cruiser" hp="168" image="p8.webp" fuel="6.5" weight="250" seatHeight="780" abs="yes"/>
+  <bike id="9" name="FAIDET PR300 MAX WP" price="11397" cc="300" engineGroup="lt600" type="enduro" hp="25" image="p9.webp" fuel="3.2" weight="140" seatHeight="850" abs="no"/>
+  <bike id="10" name="PROMAX DAIKON CB330" price="7318" cc="270" engineGroup="lt600" type="enduro" hp="26" image="p10.webp" fuel="3.1" weight="138" seatHeight="860" abs="no"/>
+  <bike id="11" name="PROMAX MX280" price="8529" cc="250" engineGroup="lt600" type="enduro" hp="24" image="p11.webp" fuel="2.9" weight="132" seatHeight="870" abs="no"/>
+  <bike id="12" name="JHLMOTO JHL Z5 NB300" price="6966" cc="300" engineGroup="lt600" type="enduro" hp="27" image="p12.webp" fuel="3.3" weight="142" seatHeight="860" abs="no"/>
+  <bike id="13" name="Yamaha MT-09/MT-09 SP" price="11200" cc="890" engineGroup="600-1000" type="naked" hp="119" image="p13.jpg" fuel="5.2" weight="193" seatHeight="825" abs="yes"/>
+  <bike id="14" name="KTM 890 Duke R / 790 Duke" price="10800" cc="889" engineGroup="600-1000" type="naked" hp="121" image="p14.jpg" fuel="4.9" weight="189" seatHeight="820" abs="yes"/>
+  <bike id="15" name="Kawasaki Z900 / Z650" price="9500" cc="948" engineGroup="600-1000" type="naked" hp="125" image="p15.jpg" fuel="5.4" weight="210" seatHeight="795" abs="yes"/>
+  <bike id="16" name="Honda CB650R / CB1000R" price="9200" cc="649" engineGroup="600-1000" type="naked" hp="95" image="p16.jpg" fuel="4.5" weight="202" seatHeight="810" abs="yes"/>
+  <bike id="17" name="Suzuki V-Strom 650" price="26952" cc="645" engineGroup="600-1000" type="adventure" hp="70" image="p17.jpg" fuel="4.7" weight="216" seatHeight="835" abs="yes"/>
+  <bike id="18" name="Aprilia Tuareg 660 Adventure" price="36411" cc="659" engineGroup="600-1000" type="adventure" hp="79" image="p18.jpg" fuel="4.4" weight="204" seatHeight="860" abs="yes"/>
+  <bike id="19" name="Yamaha Ténéré 700" price="31082" cc="689" engineGroup="600-1000" type="adventure" hp="74" image="p19.jpg" fuel="4.3" weight="205" seatHeight="875" abs="yes"/>
+  <bike id="20" name="BMW F 750 GS" price="29590" cc="853" engineGroup="600-1000" type="adventure" hp="77" image="p20.jpg" fuel="4.5" weight="224" seatHeight="815" abs="yes"/>
+  <bike id="21" name="Triumph Bonneville T140" price="8700" cc="750" engineGroup="600-1000" type="retro" hp="49" image="p21.webp" fuel="4.8" weight="230" seatHeight="790" abs="yes"/>
+  <bike id="22" name="BMW R 65 LS" price="11111" cc="810" engineGroup="600-1000" type="retro" hp="70" image="p22.webp" fuel="5.6" weight="215" seatHeight="800" abs="no"/>
+  <bike id="23" name="NSU Supermax" price="108900" cc="250" engineGroup="lt600" type="retro" hp="18" image="p23.webp" fuel="3.5" weight="160" seatHeight="770" abs="no"/>
+  <bike id="24" name="BMW R 80" price="18900" cc="800" engineGroup="600-1000" type="retro" hp="50" image="p24.webp" fuel="5.0" weight="220" seatHeight="810" abs="no"/>
+  <bike id="25" name="Honda CB500X" price="40820" cc="471" engineGroup="lt600" type="touring" hp="48" image="p25.webp" fuel="4.0" weight="197" seatHeight="830" abs="yes"/>
+  <bike id="26" name="Sharmax Tour Enduro 300" price="9926" cc="249" engineGroup="lt600" type="touring" hp="27" image="p26.webp" fuel="3.2" weight="150" seatHeight="840" abs="no"/>
+  <bike id="27" name="Ducati Multistrada V4 Rally" price="96351" cc="1158" engineGroup="gt1000" type="touring" hp="170" image="p27.webp" fuel="7.2" weight="260" seatHeight="870" abs="yes"/>
+  <bike id="28" name="Honda GL 1800 Gold Wing" price="128713" cc="1833" engineGroup="gt1000" type="touring" hp="126" image="p28.webp" fuel="7.8" weight="385" seatHeight="745" abs="yes"/>
+</bikes>

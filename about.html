@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MotoDrive — о компании</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="styles1.css">
+  <link rel="stylesheet" href="cards.css">
+</head>
+<body>
+<header>
+    <div class="nav">
+    <a href="index.html" class="logo">
+      <div class="logo-mark">
+        <img src="moto-icon.svg" alt="MotoDrive logo"/>
+      </div>
+      <div>Moto<span>Drive</span></div>
+    </a>
+    <button class="burger" id="burgerBtn"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="nav-link">Главная</a></li>
+      <li><a href="catalog.html" class="nav-link">Каталог</a></li>
+      <li><a href="reviews.html" class="nav-link">Отзывы</a></li>
+      <li><a href="about.html" class="nav-link active">О нас</a></li>
+      <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+      <li><a href="privacy.html" class="nav-link">Политика</a></li>
+    </ul>
+    <div class="cart-icon" id="cartIcon">
+      <i class="fas fa-shopping-cart"></i>
+      <span class="cart-count" id="cartCount">0</span>
+    </div>
+  </div>
+</header>
+<main class="container">
+  <div class="about-hero">
+    <h1 class="hero-title">О компании <span>MotoDrive</span></h1>
+    <p style="max-width:700px; margin:20px auto; color:var(--text-muted);">
+      Мы — ООО «МОТОДРАЙВ». Более 8 лет вдохновляем райдеров на новые приключения.
+    </p>
+  </div>
+  <div class="stats-grid">
+    <div class="stat-card"><div class="stat-number">8+</div><div>лет опыта</div></div>
+    <div class="stat-card"><div class="stat-number">5000+</div><div>довольных клиентов</div></div>
+    <div class="stat-card"><div class="stat-number">25+</div><div>моделей в каталоге</div></div>
+  </div>
+  <div class="section-header"><h2 class="section-title">Наша миссия</h2></div>
+  <div style="background:var(--bg-card); border-radius:28px; padding:32px; margin-bottom:40px; border:1px solid var(--border-subtle);">
+    <p>Дать каждому возможность почувствовать настоящую мощь и свободу на двух колёсах. Мы отбираем только лучшие модели, обеспечиваем полную поддержку и создаём сообщество единомышленников.</p>
+  </div>
+  <div class="section-header"><h2 class="section-title">Наши ценности</h2></div>
+  <div class="about-grid">
+    <div class="about-card">
+      <div class="about-img"><i class="fas fa-shield-alt"></i></div>
+      <div class="about-body"><h3>Надёжность</h3><p>Каждый мотоцикл проходит строгую проверку.</p></div>
+    </div>
+    <div class="about-card">
+      <div class="about-img"><i class="fas fa-handshake"></i></div>
+      <div class="about-body"><h3>Честность</h3><p>Прозрачные цены, никаких скрытых комиссий.</p></div>
+    </div>
+    <div class="about-card">
+      <div class="about-img"><i class="fas fa-users"></i></div>
+      <div class="about-body"><h3>Сообщество</h3><p>Регулярные мотопробеги и встречи.</p></div>
+    </div>
+  </div>
+</main>
+<footer class="footer">
+  <div class="container">
+    <p>Минск, ул. Белорусская, 19 | +375 (29) 775-21-62 | info@motodrive.by</p>
+    <p>© ООО «МОТОДРАЙВ», 2026 | <a href="privacy.html">Политика конфиденциальности</a> | <a href="contacts.html">Контакты</a></p>
+  </div>
+</footer>
+<div id="cartSidebar" class="cart-sidebar">
+  <div class="cart-header">
+    <h3><i class="fas fa-shopping-cart"></i> Корзина</h3>
+    <button class="close-cart" id="closeCartBtn">&times;</button>
+  </div>
+  <div id="cartItemsList" class="cart-items">Корзина пуста</div>
+  <div class="cart-total">Итого: <span id="cartTotalAmount">0</span> $</div>
+  <button class="btn-primary" id="checkoutBtn" style="margin-top:16px;">Оформить заказ</button>
+</div>
+<script src="common.js"></script>
+</body>
+</html>

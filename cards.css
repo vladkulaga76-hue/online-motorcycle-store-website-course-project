@@ -1,0 +1,14 @@
+.category-card,
+.advantage-card,
+.review-card 
+{
+  transition: transform 0.35s cubic-bezier(0.25, 0.8, 0.25, 1.2), box-shadow 0.35s cubic-bezier(0.25, 0.8, 0.25, 1.2);
+}
+.category-card:hover,
+.advantage-card:hover,
+.review-card:hover 
+{
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+  border-color: #e34c26;
+}/*# sourceMappingURL=cards.css.map */
